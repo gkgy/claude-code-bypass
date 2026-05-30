@@ -1,0 +1,17 @@
+{
+  "name": "bypass-claude-skill",
+  "owner": {
+    "name": "gkgy",
+    "url": "https://github.com/gkgy"
+  },
+  "plugins": [
+    {
+      "name": "bypass",
+      "description": "Toggle Claude Code bypass permissions mode. /bypass to switch on/off — all tool calls auto-approved when enabled.",
+      "version": "1.0.0",
+      "source": "./bypass",
+      "category": "utility",
+      "tags": ["permissions", "bypass", "productivity", "tools"]
+    }
+  ]
+}
